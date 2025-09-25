@@ -16,7 +16,7 @@ void setup() {
   size(1280, 720);
   smooth();
   myPort = new Serial(this, "COM9", 9600); // change COM port if needed
-  myPort.bufferUntil('.'); // read data until '.'
+  myPort.bufferUntil('.');
 }
 
 void draw() {
@@ -112,7 +112,7 @@ void drawText() {
   text("40cm", width - width * 0.0729, height - height * 0.0833);
 
   textSize(40);
-  text("Soumik", width - width * 0.875, height - height * 0.0277); // ✅ changed name
+  text("Soumik", width - width * 0.875, height - height * 0.0277);
   text("Angle: " + iAngle + " °", width - width * 0.48, height - height * 0.0277);
   if (iDistance < 40) {
     text(" " + iDistance + " cm", width - width * 0.225, height - height * 0.0277);
@@ -145,3 +145,4 @@ void drawText() {
   text("150°", 0, 0);
   popMatrix();
 }
+
