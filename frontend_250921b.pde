@@ -2,7 +2,7 @@ import processing.serial.*;
 import java.awt.event.KeyEvent;
 import java.io.IOException;
 
-Serial myPort; // defines variables
+Serial myPort;
 
 String distance = "";
 String data = "";
@@ -145,4 +145,5 @@ void drawText() {
   text("150°", 0, 0);
   popMatrix();
 }
+
 
